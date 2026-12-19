@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoomMate - Expense Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div>
+      <h1>RoomMate ✨</h1>
+      <p>Share smart. Live better.</p>
+    </div>
+    <span class="tag">Smart Expense Manager</span>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>Welcome to your shared space!</h2>
+      <p>Manage expenses fairly with your roommates.</p>
+    </section>
+
+    <section class="stats">
+      <div class="card purple">
+        <p>Total Expenses</p>
+        <h2 id="totalExpense">₹0</h2>
+      </div>
+      <div class="card teal">
+        <p>Roommates</p>
+        <h2 id="memberCount">0</h2>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>👥 Add Roommates</h2>
+      <div class="input-row">
+        <input id="memberName" placeholder="Enter roommate name">
+        <button onclick="addMember()">Add</button>
+      </div>
+      <ul id="memberList"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>💰 Add New Expense</h2>
+
+      <input id="expenseTitle" placeholder="Expense name (e.g. Groceries)">
+      <input id="expenseAmount" type="number" min="0.01" step="0.01" placeholder="Amount in ₹">
+
+      <label for="paidBy">Paid by</label>
+      <select id="paidBy">
+        <option value="">Select roommate</option>
+      </select>
+
+      <label for="splitType">Sharing method</label>
+      <select id="splitType">
+        <option value="equal">Split equally</option>
+        <option value="days">Based on days stayed</option>
+      </select>
+
+      <button class="full-btn" onclick="addExpense()">
+        Add Expense
+      </button>
+    </section>
+
+    <section class="panel">
+      <h2>📊 Expense History</h2>
+      <div id="expenseList">
+        <p>No expenses added yet.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>⚖️ Fair Share Summary</h2>
+      <div id="balanceList">
+        <p>Add roommates and expenses to see the summary.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>RoomMate © 2026 | Smart Sharing, Happy Living ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
