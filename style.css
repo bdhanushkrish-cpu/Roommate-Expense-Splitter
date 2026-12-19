@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5fb;
+  color: #252344;
+}
+
+.header {
+  background: linear-gradient(120deg, #6558d3, #21b6a8);
+  color: white;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+.header p {
+  margin-top: 6px;
+}
+
+.tag {
+  background: white;
+  color: #6558d3;
+  padding: 10px 15px;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.container {
+  max-width: 950px;
+  margin: 25px auto;
+  padding: 0 16px;
+}
+
+.welcome {
+  margin-bottom: 20px;
+}
+
+.welcome p {
+  color: #77758c;
+  margin-top: 8px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  padding: 23px;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px #00000012;
+}
+
+.card h2 {
+  margin-top: 12px;
+  font-size: 27px;
+}
+
+.purple {
+  background: #6558d3;
+}
+
+.teal {
+  background: #21b6a8;
+}
+
+.panel {
+  background: white;
+  padding: 23px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px #0000000d;
+}
+
+.panel h2 {
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 14px;
+  border: 1px solid #deddeb;
+  border-radius: 9px;
+  font-size: 15px;
+  background: white;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+button {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 9px;
+  background: #6558d3;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.full-btn {
+  width: 100%;
+  background: #21a99e;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+#memberList {
+  list-style: none;
+}
+
+#memberList li, .expense-item,
+.balance-item {
+  padding: 12px;
+  background: #f5f5fb;
+  border-radius: 9px;
+  margin-top: 9px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+#memberList button {
+  padding: 7px 10px;
+  background: #e76f78;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #77758c;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 22px 18px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
